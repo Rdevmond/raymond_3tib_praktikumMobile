@@ -7,6 +7,7 @@ import androidx.appcompat.app.AppCompatActivity
 import androidx.core.view.ViewCompat
 import androidx.core.view.WindowInsetsCompat
 import androidx.fragment.app.Fragment
+import com.example.raymond_3tib.Buku.BukuFragment
 import com.example.raymond_3tib.Home.HomeFragment
 import com.example.raymond_3tib.Message.MessageFragment
 import com.example.raymond_3tib.More.MoreFragment
@@ -44,6 +45,10 @@ class BaseActivity : AppCompatActivity() {
                 }
                 R.id.note -> {
                     replaceFragment(NoteFragment())
+                    true
+                }
+                R.id.buku -> {
+                    replaceFragment(BukuFragment())
                     true
                 }
                 else -> false // false jika item tidak dikenal
